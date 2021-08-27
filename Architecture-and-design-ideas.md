@@ -24,13 +24,11 @@
 
 
 | Input  | Consumer | Data / Message | Notes |
-| :------------- | :------------- | :------------- | :------------- |
+| ------------- | ------------- | ------------- | ------------- |
 |Database Table| PDF Crawler| List of company names and URLs ||
 
 
 ## Mockups:
-![](/data/prototype_bizres_1.jpg)
-![](/data/prototype_bizres_2.jpg)
-![](/data/prototype_bizres_2.jpg)
-
-
+![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_1.jpg)
+![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_2.jpg)
+![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_2.jpg)

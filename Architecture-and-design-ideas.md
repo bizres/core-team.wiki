@@ -29,8 +29,8 @@
 
 
 ## Mockups:
-![](/main/data/prototype_bizres_1.jpg)
-![](/main/data/prototype_bizres_2.jpg)
-![](/main/data/prototype_bizres_2.jpg)
+![](/data/prototype_bizres_1.jpg)
+![](/data/prototype_bizres_2.jpg)
+![](/data/prototype_bizres_2.jpg)
 
 

@@ -23,9 +23,15 @@
 ## Interfaces between the components:
 
 
-| Input  | Consumer | Data / Message | Notes |
+| Source  | Consumer | Data / Message | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-|Database Table| PDF Crawler| List of company names and URLs ||
+| Company database | PDF Crawler| List of company names and URLs ||
+| PDF Crawler | Decision tool | PDF URLs | The URLs point to remote domains|
+| Approved report repository | Content analysis tool| PDF URLs | The URLs point to a *local* server, where the PDFs stored permanently|
+| Content analysis tool | Statistics database | The results of content analysis as structured data ||
+| Statistics database | Rating tool | Structured data | |
+| Rating tool | Rating database | Structured data | |
+| Rating database | Filter tool | Structured data | |
 
 
 ## Mockups:

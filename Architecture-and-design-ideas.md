@@ -9,6 +9,7 @@
 ## Databases
 
 - Company list and their metadata
+- List of themes, keywords and respective laws that refer to them
 - Approved report repository
 - Statistics database
 - Rating database

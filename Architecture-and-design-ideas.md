@@ -1,4 +1,4 @@
-List of components:
+## List of components:
 
 * Website crawler for finding the possible PDF reports
 * Decision tool for approving the relevant reports
@@ -6,18 +6,21 @@ List of components:
 * Rating tool for building the rating matrix with fulfillment of the themes
 * Filtering and listing the companies with their ratings on different themes 
 
-Databases:
+## Databases:
 
 - Company list and their metadata
 - Approved report repository
 - Statistics database
 - Rating database
 
-Configurations:
+## Configurations:
 
 - Relevant PDFs
 - Laws and combination of themes
 - Themes for crawling and content analysis
 - Filtering possibilities
 
-
+## Mockups:
+![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_1.jpg)
+![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_2.jpg)
+![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_2.jpg)

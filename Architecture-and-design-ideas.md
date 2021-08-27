@@ -20,6 +20,14 @@
 - Themes for crawling and content analysis
 - Filtering possibilities
 
+## Interfaces between the components:
+
+
+| Input  | Consumer | Data / Message | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+|Database Table| PDF Crawler| List of company names and URLs ||
+
+
 ## Mockups:
 ![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_1.jpg)
 ![](https://github.com/catilgan/businessresponsibility.ch/blob/main/data/prototype_bizres_2.jpg)
